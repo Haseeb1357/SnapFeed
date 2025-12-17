@@ -14,7 +14,7 @@ export default function ProfilePage() {
     const currentUser: User = {
         id: 'current_user',
         username: 'current_user',
-        name: 'Antigravity Agent',
+        name: 'Haseeb_Encoder',
         avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Felix',
         hasStory: false
     };

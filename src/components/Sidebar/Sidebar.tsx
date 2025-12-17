@@ -19,7 +19,7 @@ export default function Sidebar() {
                     <div className="w-14 h-14 rounded-full bg-gradient-to-tr from-yellow-400 to-fuchsia-600 mr-4"></div>
                     <div>
                         <p className="font-bold text-black">current_user</p>
-                        <p className="text-gray-500">Antigravity Agent</p>
+                        <p className="text-gray-500">Haseeb_Encoder</p>
                     </div>
                 </Link>
                 <button className="text-blue-500 font-semibold text-xs">Switch</button>
@@ -50,7 +50,7 @@ export default function Sidebar() {
             {/* Footer */}
             <div className="mt-8 text-xs text-gray-300 space-y-2">
                 <p>About · Help · Press · API · Jobs · Privacy · Terms · Locations · Language</p>
-                <p>© 2024 SNAPFEED FROM ANTIGRAVITY</p>
+                <p>© 2024 SNAPFEED FROM HASEEB</p>
             </div>
         </div>
     );

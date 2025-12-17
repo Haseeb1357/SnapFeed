@@ -53,7 +53,7 @@ export default function CreatePostModal() {
                 user: {
                     id: 'current_user',
                     username: 'current_user', // Matching sidebar mock
-                    name: 'Antigravity Agent',
+                    name: 'Haseeb_Encoder',
                     avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Felix', // Reusing seed
                     hasStory: false,
                 },

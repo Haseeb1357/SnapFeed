@@ -54,8 +54,8 @@ export default function ProfileHeader({ user, postsCount }: ProfileHeaderProps) 
                     <div className="font-semibold text-black">{user.name}</div>
                     <div className="text-black">
                         Digital Creator 📸<br />
-                        Building the future of AI agents with Google Deepmind.<br />
-                        <span className="text-blue-900 font-semibold cursor-pointer">bit.ly/antigravity</span>
+                        Building the future of social networking.<br />
+                        <span className="text-blue-900 font-semibold cursor-pointer">haseeb.dev</span>
                     </div>
                 </div>
 
